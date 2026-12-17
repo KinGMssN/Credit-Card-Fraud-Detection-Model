@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Animated comparison of legit and fraud transactions: amount and average V1 and V2">
+<defs><linearGradient id="f4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06122e"/><stop offset="0.55" stop-color="#14083b"/><stop offset="1" stop-color="#02060f"/></linearGradient><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="340" rx="22" fill="url(#f4)"/>
+<text x="40" y="44" font-family="'Courier New', Courier, monospace" font-size="22" font-weight="700" fill="#22d3ee">LEGIT vs FRAUD</text>
+<text x="40" y="62" font-family="'Courier New', Courier, monospace" font-size="14" fill="#8fa3c8">what the full dataset shows (notebook group statistics)</text>
+<text x="40" y="104" font-family="'Courier New', Courier, monospace" font-size="16" font-weight="700" fill="#fbbf24">AMOUNT</text>
+<text x="40" y="140" font-family="'Courier New', Courier, monospace" font-size="14" fill="#e8f1ff" xml:space="preserve">Median  legit</text><rect x="190" y="120" width="300" height="26" rx="8" fill="#14264f"/>
+<rect x="190" y="120" width="0" height="26" rx="8" fill="#34d399"><animate attributeName="width" values="0;44.0;44.0" keyTimes="0;0.25;1" dur="7s" begin="0.0s" repeatCount="indefinite"/></rect>
+<text x="244" y="139" font-family="'Courier New', Courier, monospace" font-size="14" font-weight="700" fill="#fff">22.00</text>
+<text x="40" y="180" font-family="'Courier New', Courier, monospace" font-size="14" fill="#e8f1ff" xml:space="preserve">Median  fraud</text><rect x="190" y="160" width="300" height="26" rx="8" fill="#14264f"/>
+<rect x="190" y="160" width="0" height="26" rx="8" fill="#ff4d4d"><animate attributeName="width" values="0;18.5;18.5" keyTimes="0;0.25;1" dur="7s" begin="0.15s" repeatCount="indefinite"/></rect>
+<text x="218" y="179" font-family="'Courier New', Courier, monospace" font-size="14" font-weight="700" fill="#fff">9.25</text>
+<text x="40" y="220" font-family="'Courier New', Courier, monospace" font-size="14" fill="#e8f1ff" xml:space="preserve">Mean    legit</text><rect x="190" y="200" width="300" height="26" rx="8" fill="#14264f"/>
+<rect x="190" y="200" width="0" height="26" rx="8" fill="#34d399"><animate attributeName="width" values="0;176.6;176.6" keyTimes="0;0.25;1" dur="7s" begin="0.3s" repeatCount="indefinite"/></rect>
+<text x="377" y="219" font-family="'Courier New', Courier, monospace" font-size="14" font-weight="700" fill="#fff">88.29</text>
+<text x="40" y="260" font-family="'Courier New', Courier, monospace" font-size="14" fill="#e8f1ff" xml:space="preserve">Mean    fraud</text><rect x="190" y="240" width="300" height="26" rx="8" fill="#14264f"/>
+<rect x="190" y="240" width="0" height="26" rx="8" fill="#ff4d4d"><animate attributeName="width" values="0;244.4;244.4" keyTimes="0;0.25;1" dur="7s" begin="0.44999999999999996s" repeatCount="indefinite"/></rect>
+<text x="444" y="259" font-family="'Courier New', Courier, monospace" font-size="14" font-weight="700" fill="#fff">122.21</text>
+<text x="640" y="104" font-family="'Courier New', Courier, monospace" font-size="16" font-weight="700" fill="#fbbf24">AVERAGE OF V1 AND V2</text>
+<line x1="960" y1="116" x2="960" y2="290" stroke="#5a6fa0" stroke-width="2"/>
+<text x="640" y="140" font-family="'Courier New', Courier, monospace" font-size="14" fill="#e8f1ff">V1 legit</text>
+<rect x="960" y="120" width="0" height="26" rx="8" fill="#34d399"><animate attributeName="width" values="0;3.0;3.0" keyTimes="0;0.25;1" dur="7s" begin="0.0s" repeatCount="indefinite"/></rect>
+<text x="971" y="139" font-family="'Courier New', Courier, monospace" font-size="14" font-weight="700" fill="#fff">+0.01</text>
+<text x="640" y="180" font-family="'Courier New', Courier, monospace" font-size="14" fill="#e8f1ff">V1 fraud</text>
+<rect x="960" y="160" width="0" height="26" rx="8" fill="#ff4d4d"><animate attributeName="width" values="0;143.2;143.2" keyTimes="0;0.25;1" dur="7s" begin="0.15s" repeatCount="indefinite"/><animate attributeName="x" values="960;816.8;816.8" keyTimes="0;0.25;1" dur="7s" begin="0.15s" repeatCount="indefinite"/></rect>
+<text x="747" y="179" font-family="'Courier New', Courier, monospace" font-size="14" font-weight="700" fill="#fff">-4.77</text>
+<text x="640" y="220" font-family="'Courier New', Courier, monospace" font-size="14" fill="#e8f1ff">V2 legit</text>
+<rect x="960" y="200" width="0" height="26" rx="8" fill="#34d399"><animate attributeName="width" values="0;3.0;3.0" keyTimes="0;0.25;1" dur="7s" begin="0.30s" repeatCount="indefinite"/><animate attributeName="x" values="960;957.0;957.0" keyTimes="0;0.25;1" dur="7s" begin="0.30s" repeatCount="indefinite"/></rect>
+<text x="887" y="219" font-family="'Courier New', Courier, monospace" font-size="14" font-weight="700" fill="#fff">-0.01</text>
+<text x="640" y="260" font-family="'Courier New', Courier, monospace" font-size="14" fill="#e8f1ff">V2 fraud</text>
+<rect x="960" y="240" width="0" height="26" rx="8" fill="#ff4d4d"><animate attributeName="width" values="0;108.7;108.7" keyTimes="0;0.25;1" dur="7s" begin="0.44999999999999996s" repeatCount="indefinite"/></rect>
+<text x="1077" y="259" font-family="'Courier New', Courier, monospace" font-size="14" font-weight="700" fill="#fff">+3.62</text>
+<text x="40" y="318" font-family="'Courier New', Courier, monospace" font-size="13" fill="#8fa3c8">Fraud is typically a smaller amount (median) but has some larger ones; V1 and V2 differ sharply.</text>
+</svg>
